@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jackson Carter | Web Developer</title>
+    <style>
+        :root {
+            --bg-color: #1a1a1a;
+            --text-color: #e0e0e0;
+            --accent-color: #3b82f6;
+            --card-bg: #2d2d2d;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        header {
+            margin-bottom: 4rem;
+            border-bottom: 1px solid #404040;
+            padding-bottom: 2rem;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin: 0 0 0.5rem 0;
+            color: #ffffff;
+        }
+
+        h2 {
+            font-size: 1.2rem;
+            font-weight: 400;
+            color: #a0a0a0;
+            margin-top: 0;
+        }
+
+        p {
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+            color: #ffffff;
+            margin-bottom: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        /* Project Card */
+        .project-card {
+            background-color: var(--card-bg);
+            border-radius: 8px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border: 1px solid #404040;
+            transition: transform 0.2s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-2px);
+            border-color: var(--accent-color);
+        }
+
+        .project-title {
+            font-size: 1.4rem;
+            margin: 0 0 1rem 0;
+            color: #ffffff;
+        }
+
+        .project-link {
+            display: inline-block;
+            margin-top: 1rem;
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .project-link:hover {
+            text-decoration: underline;
+        }
+
+        /* Skills Tags */
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .skill-tag {
+            background-color: #333;
+            color: #ddd;
+            padding: 0.4rem 0.8rem;
+            border-radius: 4px;
+            font-size: 0.9rem;
+        }
+
+        /* Footer Links */
+        .social-links {
+            margin-top: 4rem;
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .social-links a {
+            color: #a0a0a0;
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .social-links a:hover {
+            color: var(--accent-color);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Jackson Carter</h1>
+            <h2>Full-Stack Web Developer</h2>
+        </header>
+
+        <section>
+            <p>Hey, I'm Jackson. I'm a web developer based out of the Atlanta area. I spend most of my days writing code, drinking a slightly concerning amount of coffee, and trying to fix clunky software.</p>
+            <p>I specialize in building clean, fast, and user-friendly web applications. Right now, my main focus is bootstrapping an independent SaaS project.</p>
+        </section>
+
+        <section>
+            <h3 class="section-title">What I'm Building</h3>
+            
+            <div class="project-card">
+                <h4 class="project-title">SignUpBreeze</h4>
+                <p>An ad-free, zero-account alternative to traditional volunteer signup sheets. I got so tired of seeing event organizers struggle with messy spreadsheets and pop-up ads that I decided to build a better way.</p>
+                <p>Volunteers can claim a shift in one tap, and the system handles the 48-hour automated reminders.</p>
+                <a href="https://signupbreeze.com" target="_blank" class="project-link">Visit SignUpBreeze &rarr;</a>
+            </div>
+        </section>
+
+        <section>
+            <h3 class="section-title">Tech Stack</h3>
+            <div class="skills">
+                <span class="skill-tag">HTML & CSS</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">React</span>
+                <span class="skill-tag">Svelte</span>
+                <span class="skill-tag">Node.js</span>
+                <span class="skill-tag">Supabase</span>
+            </div>
+        </section>
+
+        <div class="social-links">
+            <a href="https://twitter.com/YourTwitterHandle">Twitter (X)</a>
+            <a href="https://github.com/YourGithubHandle">GitHub</a>
+            <a href="mailto:jackson@signupbreeze.com">Email Me</a>
+        </div>
+    </div>
+
+</body>
+</html>
